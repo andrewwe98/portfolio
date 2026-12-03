@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@theme { --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif; --font-mono: "DM Mono", ui-monospace, monospace; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f4f2ed; }
+* { box-sizing: border-box; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #d8ff52; color: #101b2e; }
